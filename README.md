@@ -1,145 +1,82 @@
-# AssetTrack – IT Asset Management System
+# Centralized E-Study Platform
 
-**A Full-Stack Enterprise IT Asset Management Application**
+A full-stack online learning platform designed to provide centralized study materials, topic-wise learning, quiz practice, interview preparation, and learning progress tracking. It separates student and administrator workflows so learners can study and track attempts while administrators manage users, subjects, and content.
 
-AssetTrack is a web-based IT Asset Management System developed to simplify organizational asset tracking and management.
-
-The application provides centralized management of employees, IT assets, assignments, returns, warranty records and maintenance activities through an administrator dashboard.
-
-Built using Java 21, Spring Boot 3.5.7, React.js and TiDB Cloud, AssetTrack follows a layered monolithic architecture with RESTful API communication.
-
-<p align="center">
-  <img src="screenshots/Dashboard.png" width="90%" alt="AssetTrack dashboard"/>
-</p>
-
-## Live Application
-
-**Live Demo:** [https://assettrack-w0w7.onrender.com](https://assettrack-w0w7.onrender.com)
-
-**GitHub:** [https://github.com/Pranavkharage/AssetTrack](https://github.com/Pranavkharage/AssetTrack)
+- **Live Demo:** https://centralized-e-study.onrender.com
+- **GitHub Repository:** https://github.com/Pranavkharage/Centralized-E-Study
 
 ## Key Features
 
-### 1. Authentication and Authorization
-- Admin and employee login.
-- JWT-based authentication.
-- Password hashing.
-- Role-based access control.
-
-### 2. Employee Management
-- Employee registration and management.
-- Unique employee codes.
-- Department and designation information.
-- Employee login credentials.
-
-### 3. Asset Management
-- Asset registration and inventory management.
-- Unique asset codes and serial numbers.
-- Asset categories and brands.
-- Model, purchase date and purchase price.
-- Vendor information.
-- Asset availability tracking.
-
-### 4. Asset Assignment and Returns
-- Assign assets to employees.
-- Maintain assignment records.
-- Track assigned assets.
-- Record asset returns.
-- Monitor asset allocation.
-
-### 5. Warranty Management
-- Maintain asset warranty records.
-- Track warranty start and end dates.
-- Identify expired warranties.
-- Monitor upcoming warranty expirations.
-
-### 6. Maintenance Management
-- Report damaged or faulty assets.
-- Record reported issues.
-- Track maintenance status.
-- Record repair costs.
-- Maintain repair resolutions.
-
-**Maintenance lifecycle:**
-
-`Pending → In Progress → Completed`
-
-### 7. Dashboard and Reports
-- Asset inventory overview.
-- Employee information.
-- Assignment tracking.
-- Warranty information.
-- Maintenance reports.
+1. **User Authentication**
+   - Registration, login, and account management.
+   - Role-based access control (`STUDENT` / `ADMIN`) secured with Spring Security and JWT.
+2. **Subject & Topic Management**
+   - Centralized subject catalog with topic-wise learning modules.
+   - Dynamic content loading from MongoDB Atlas.
+   - Admin CRUD controls for subjects and study resources.
+3. **Quiz System**
+   - Interactive topic-based practice quizzes and an AI Quiz interface.
+   - Quiz submission and attempt history tracking.
+4. **Learning Progress**
+   - Dashboard tracking quiz attempts, completion status, and study activity.
+5. **Interview Preparation**
+   - Dedicated Q&A section organized for programming and technical interviews.
+6. **Admin Dashboard**
+   - Separate administrator sign-in, user management, and subject/content moderation.
+7. **User Interface**
+   - Responsive React interface with light and dark dashboard themes.
 
 ## Screenshots
 
 ### 1. Authentication
-
 <p align="center">
-  <img src="screenshots/Login.png" width="49%" alt="Admin login"/>
-  <img src="screenshots/User_login.png" width="49%" alt="Employee login"/>
-</p>
-
-<p align="center">
-  <img src="screenshots/User_login_overview.png" width="90%" alt="Employee login overview"/>
+  <img src="screenshots/Login.png" width="48%" alt="Login page" />
+  <img src="screenshots/Registration.png" width="48%" alt="Registration page" />
 </p>
 
 ### 2. Admin Dashboard
-
 <p align="center">
-  <img src="screenshots/Dashboard.png" width="90%" alt="AssetTrack dashboard"/>
+  <img src="screenshots/Admin_login.png" width="48%" alt="Administrator login" />
+  <img src="screenshots/Admin_panel.png" width="48%" alt="Administrator dashboard" />
 </p>
 
-### 3. Employee Management
-
+### 3. User & Subject Management
 <p align="center">
-  <img src="screenshots/Employees.png" width="90%" alt="Employee listing"/>
+  <img src="screenshots/Handling_users.png" width="48%" alt="User management" />
+  <img src="screenshots/Adding_subjects.png" width="48%" alt="Adding subjects" />
 </p>
 
+### 4. Subjects & Learning Content
 <p align="center">
-  <img src="screenshots/Add_employee.png" width="90%" alt="Add employee"/>
+  <img src="screenshots/Subjects.png" width="90%" alt="Subjects and topics" />
 </p>
 
-### 4. Asset Management
-
+### 5. Quiz & Interview Preparation
 <p align="center">
-  <img src="screenshots/Assets.png" width="90%" alt="Asset inventory"/>
+  <img src="screenshots/Ai_quiz.png" width="48%" alt="AI quiz" />
+  <img src="screenshots/Interview_QA.png" width="48%" alt="Interview questions and answers" />
 </p>
 
+### 6. Learning Progress
 <p align="center">
-  <img src="screenshots/Add_asset.png" width="90%" alt="Add asset"/>
+  <img src="screenshots/My_progress.png" width="90%" alt="Learning progress" />
 </p>
 
-### 5. Asset Assignment
-
+### 7. Dashboard Themes
 <p align="center">
-  <img src="screenshots/Assignments.png" width="90%" alt="Asset assignments"/>
-</p>
-
-### 6. Warranty Management
-
-<p align="center">
-  <img src="screenshots/Warranty.png" width="90%" alt="Warranty management"/>
-</p>
-
-### 7. Maintenance Management
-
-<p align="center">
-  <img src="screenshots/Maintenance.png" width="90%" alt="Maintenance management"/>
-</p>
-
-<p align="center">
-  <img src="screenshots/Maintenance_reports.png" width="90%" alt="Maintenance reports"/>
+  <img src="screenshots/White_theme_dashboard.png" width="48%" alt="Light theme dashboard" />
+  <img src="screenshots/Black_theme_dashboard.png" width="48%" alt="Dark theme dashboard" />
 </p>
 
 ## Technology Stack
 
 | Component | Technology |
-|---|---|
-| Frontend | React.js, JavaScript, CSS |
-| Backend | Java 21, Spring Boot 3.5.7 |
+| :--- | :--- |
+| Frontend | React.js, JavaScript, HTML, CSS |
+| Backend | Java 21, Spring Boot |
 | Security | Spring Security, JWT |
-| Database | TiDB Cloud (MySQL-compatible) |
+| Relational Database | TiDB Cloud (MySQL-compatible) |
+| NoSQL Database | MongoDB Atlas |
 | ORM | Spring Data JPA, Hibernate |
 | API Architecture | RESTful APIs |
 | API Testing | Postman |
@@ -147,158 +84,36 @@ Built using Java 21, Spring Boot 3.5.7, React.js and TiDB Cloud, AssetTrack foll
 | Deployment | Render |
 | Version Control | Git, GitHub |
 
+## Database Architecture
+
+The platform uses a polyglot persistence model:
+
+- **TiDB Cloud (MySQL-compatible):** Stores user accounts, roles, and relational metadata.
+- **MongoDB Atlas:** Stores flexible subject, topic, and study-resource documents loaded dynamically.
+
 ## Application Architecture
 
-AssetTrack follows a layered monolithic architecture.
-
-### Frontend Layer
-- React.js
-- JavaScript
-- CSS
-- REST API integration
-
-### Backend Layers
-
-**Controller Layer**
-- Handles HTTP requests.
-- Exposes REST API endpoints.
-
-**Service Layer**
-- Contains business logic.
-- Handles employee, asset, assignment and maintenance operations.
-
-**Repository Layer**
-- Handles database access through Spring Data JPA.
-
-**Entity Layer**
-- Represents relational database entities.
-
-**Security Layer**
-- Handles authentication and authorization.
-
-### Database Layer
-
-TiDB Cloud stores the application data.
-
-The database contains eight main tables:
-
-1. `users`
-2. `roles`
-3. `employees`
-4. `categories`
-5. `assets`
-6. `assignments`
-7. `warranties`
-8. `maintenance_records`
-
-## Core Application Workflows
-
-### Employee and Asset Registration
-1. Administrator logs in.
-2. Employee information is registered.
-3. Assets are added to inventory.
-4. Asset details are stored in the database.
-
-### Asset Assignment
-1. Administrator selects an available asset.
-2. An employee is selected.
-3. Assignment details are submitted.
-4. Asset allocation is recorded.
-
-### Asset Return
-1. Administrator selects an active assignment.
-2. Return details are recorded.
-3. Asset availability is updated.
-
-### Warranty Tracking
-1. Warranty information is registered.
-2. Warranty dates are maintained.
-3. Warranty status and expiry information are monitored.
-
-### Maintenance Tracking
-1. An employee or administrator reports an asset issue.
-2. A maintenance record is created.
-3. Maintenance status is updated.
-4. Repair cost and resolution are recorded.
-5. Completed repairs are reflected in maintenance records.
+- **Frontend:** React SPA communicating with backend REST endpoints.
+- **Backend (Layered Spring Boot):**
+  - **Controller Layer:** HTTP routing and REST API contracts.
+  - **Service Layer:** Business logic, quiz evaluation, and progress aggregation.
+  - **Repository Layer:** Spring Data JPA and NoSQL data access.
+  - **Model / Entity Layer:** Domain entities and DTOs.
+  - **Security Layer:** Authentication filters, password encoding, and JWT validation.
 
 ## Project Structure
 
 ```text
-AssetTrack/
+Centralized-E-Study/
 ├── src/
 │   └── main/
-│       ├── java/
-│       │   └── application source code
-│       └── resources/
-│           └── application.properties
+│       ├── java/        # Application source code
+│       └── resources/   # Spring configuration files
 ├── frontend/
 │   ├── src/
 │   └── public/
+├── database/
+├── postman/
 ├── screenshots/
 ├── pom.xml
 └── README.md
-```
-
-*Adjust directory names if your actual repository uses a different frontend or package structure.*
-
-## Local Installation
-
-### Prerequisites
-- Java 21
-- Maven
-- Node.js and npm
-- TiDB Cloud or a MySQL-compatible database
-
-### Backend Configuration
-
-Configure these environment variables:
-
-```properties
-DB_URL=your_database_url
-DB_USERNAME=your_database_username
-DB_PASSWORD=your_database_password
-```
-
-Run the backend:
-
-```bash
-mvn spring-boot:run
-```
-
-### Frontend Configuration
-
-Navigate to the React frontend directory:
-
-```bash
-npm install
-npm run dev
-```
-
-Configure the frontend API base URL to point to your local backend.
-
-## Deployment
-
-AssetTrack is deployed on Render.
-
-- React frontend.
-- Spring Boot backend.
-- TiDB Cloud relational database.
-
-Database credentials and sensitive configuration values are maintained through environment variables.
-
-## Future Enhancements
-- Asset depreciation tracking.
-- Automated warranty notifications.
-- Advanced maintenance analytics.
-- Asset utilization reports.
-- Exportable inventory reports.
-
-## Author
-
-**Pranav Sanjay Kharage**
-
-B.E. Computer Engineering | Java Full-Stack Developer
-
-- GitHub: [https://github.com/Pranavkharage](https://github.com/Pranavkharage)
-- LinkedIn: [https://linkedin.com/in/pranav-kharage-824354258/](https://linkedin.com/in/pranav-kharage-824354258/)
