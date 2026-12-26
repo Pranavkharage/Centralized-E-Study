@@ -171,7 +171,6 @@ DB_URL=your_database_url
 DB_USERNAME=your_database_username
 DB_PASSWORD=your_database_password
 DB_URI=your_database_uri
-
 ```
 
 Run the Backend
