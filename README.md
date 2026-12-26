@@ -8,81 +8,81 @@ The platform includes separate student and administrator functionality, allowing
 - GitHub Repository: https://github.com/Pranavkharage/Centralized-E-Study
 
 ## Key Features
-1. User Authentication
+### 1. User Authentication
 - User registration and login.
 - Secure authentication using Spring Security.
 - Role-based access for students and administrators.
 - User account management.
 
-2. Subject and Topic Management
+### 2. Subject and Topic Management
 - Centralized collection of subjects and topics.
 - Dynamic loading of study content from MongoDB Atlas.
 - Administrator functionality to add and manage subjects.
 - Organized topic-wise learning resources.
 
-3. Quiz System
+### 3. Quiz System
 - Interactive quiz practice.
 - AI Quiz interface.
 - Topic-based quiz activities.
 - Quiz submission and attempt tracking.
 
-4. Learning Progress
+### 4. Learning Progress
 - Track quiz attempts.
 - View learning progress.
 - Monitor learning activity through the dashboard.
 
-5. Interview Preparation
+### 5. Interview Preparation
 - Dedicated Interview Q&A section.
 - Organized technical interview questions and answers.
 - Supports programming and technical interview preparation.
 
-6. Admin Dashboard
+### 6. Admin Dashboard
 - Dedicated administrator login.
 - Dashboard for platform management.
 - User management.
 - Subject and study-content management.
 
-7. User Interface
+### 7. User Interface
 - Responsive React-based interface.
 - Light and dark dashboard themes.
 - Organized navigation and learning sections.
 
 ## Screenshots
-1. Authentication
+### Authentication
 <p align="center">
   <img src="screenshots/Login.png" width="48%" alt="Login page"/>
   <img src="screenshots/Registration.png" width="48%" alt="Registration page"/>
 </p>
 
-2. Admin Dashboard
+### Admin Dashboard
 <p align="center">
   <img src="screenshots/Admin_login.png" width="48%" alt="Administrator login"/>
   <img src="screenshots/Admin_panel.png" width="48%" alt="Administrator dashboard"/>
 </p>
 
-3. User Management and Subject Management
+### User Management and Subject Management
 <p align="center">
   <img src="screenshots/Handling_users.png" width="48%" alt="User management"/>
   <img src="screenshots/Adding_subjects.png" width="48%" alt="Adding subjects"/>
 </p>
 
-4. Subjects and Learning Content
+### Subjects and Learning Content
 <p align="center">
   <img src="screenshots/Subjects.png" width="90%" alt="Subjects and topics"/>
 </p>
 
-5. Quiz and Interview Preparation
+### Quiz and Interview Preparation
 <p align="center">
   <img src="screenshots/Ai_quiz.png" width="48%" alt="AI quiz"/>
   <img src="screenshots/Interview_QA.png" width="48%" alt="Interview questions and answers"/>
 </p>
 
-6. Learning Progress
+### Learning Progress
 <p align="center">
   <img src="screenshots/My_progress.png" width="90%" alt="Learning progress"/>
 </p>
 
-7. Dashboard Themes
+### Dashboard Themes
 <p align="center">
   <img src="screenshots/White_theme_dashboard.png" width="48%" alt="Light theme dashboard"/>
   <img src="screenshots/Black_theme_dashboard.png" width="48%" alt="Dark theme dashboard"/>
@@ -162,27 +162,33 @@ Centralized-E-Study/
 - MongoDB Atlas account
 - TiDB Cloud account or compatible MySQL database
 
-1. Clone the Repository
-```bash
-git clone https://github.com/Pranavkharage/Centralized-E-Study.git
-cd Centralized-E-Study
+### Backend Configuration
+
+Configure these environment variables:
+
+```text
+DB_URL=your_database_url
+DB_USERNAME=your_database_username
+DB_PASSWORD=your_database_password
+DB_URI=your_database_uri
+
 ```
 
-2. Configure Backend
-Configure the required database connection details and application environment variables.
-Do not commit database passwords, JWT secrets, or other sensitive credentials.
-
-3. Run the Backend
+Run the Backend
 ```bash
 mvn spring-boot:run
 ```
 
-4. Run the Frontend
+### Frontend Configuration
+
+Navigate to the React frontend directory:
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
+
 Configure the frontend API base URL to point to your running backend.
 
 ## Deployment
@@ -200,8 +206,11 @@ Sensitive configuration values are maintained through environment variables.
 - More interview preparation content.
 
 ## Author
-Pranav Sanjay Kharage
-B.E. Computer Engineering
-Java Full-Stack Developer
+
+**Pranav Sanjay Kharage**
+
+B.E. Computer Engineering | Java Full-Stack Developer
+
+- Portfolio: https://pranavkharage.netlify.app/
 - GitHub: https://github.com/Pranavkharage
 - LinkedIn: https://linkedin.com/in/pranav-kharage-824354258/
